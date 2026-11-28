@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Full Adder Simulator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header>
+  <span class="tag">Digital Electronics</span>
+  <h1>Full Adder Simulator</h1>
+  <p>Tap the inputs to add three bits: A + B + Cin</p>
+</header>
+
+<section class="card" aria-label="Inputs">
+  <h2>Inputs</h2>
+  <div class="inputs" id="inputs"></div>
+</section>
+
+<section class="card" aria-live="polite">
+  <h2>Output</h2>
+  <div class="results">
+    <div class="res" id="rs"><small>Sum</small><strong id="vs">0</strong></div>
+    <div class="res" id="rc"><small>Carry out (Cout)</small><strong id="vc">0</strong></div>
+  </div>
+  <div class="explain" id="explain"></div>
+</section>
+
+<section class="card">
+  <h2>Truth table</h2>
+  <div class="scroll"><table id="tt"></table></div>
+</section>
+
+<p class="foot">Sum = A ⊕ B ⊕ Cin &nbsp;·&nbsp; Cout = AB + Cin(A ⊕ B)</p>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
